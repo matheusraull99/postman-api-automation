@@ -1,0 +1,90 @@
+{
+	"id": "9f068be3-5460-4bb9-a775-c3572fdd16e8",
+	"name": "Projeto Testes JSONPlaceholder",
+	"timestamp": "2026-01-13T17:08:34.296Z",
+	"collection_id": "51453528-96a8eb59-b623-4524-8d21-99da2ac0b9f8",
+	"folder_id": 0,
+	"environment_id": "51453528-f969aa18-d9d5-4bf5-a4c2-b616e3cc1c22",
+	"totalPass": 3,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-01-13T17:08:33.169Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "4129b19f-9b97-4953-952a-a70045d6be64",
+			"name": "Criar Post",
+			"url": "https://jsonplaceholder.typicode.com/posts",
+			"time": 154,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status deve ser 201": true,
+				"Deve retornar um ID": true
+			},
+			"testPassFailCounts": {
+				"Status deve ser 201": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Deve retornar um ID": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				154
+			],
+			"allTests": [
+				{
+					"Status deve ser 201": true,
+					"Deve retornar um ID": true
+				}
+			]
+		},
+		{
+			"id": "4f5958b5-1e8c-43d1-81f7-e03b3f4a8c56",
+			"name": "New Request",
+			"url": "https://jsonplaceholder.typicode.com/posts/101",
+			"time": 130,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status de deleção deve ser 200 ou 204": true
+			},
+			"testPassFailCounts": {
+				"Status de deleção deve ser 200 ou 204": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				130
+			],
+			"allTests": [
+				{
+					"Status de deleção deve ser 200 ou 204": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 284,
+	"collection": {
+		"requests": [
+			{
+				"id": "4129b19f-9b97-4953-952a-a70045d6be64",
+				"method": "POST"
+			},
+			{
+				"id": "4f5958b5-1e8c-43d1-81f7-e03b3f4a8c56",
+				"method": "DELETE"
+			}
+		]
+	}
+}
